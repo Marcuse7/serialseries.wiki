@@ -2,7 +2,7 @@
 
 ## Google Cloud  
 
-![Google Cloud logo](https://cloud.google.com/_static/e0c37e1e84/images/cloud/cloud-logo.svg?hl=de)
+<img src="https://cloud.google.com/_static/e0c37e1e84/images/cloud/cloud-logo.svg?hl=de" alt="Google Cloud logo" height="36">
 
 
 ### Unencrypted, from command line
