@@ -3,6 +3,7 @@
 ## Install
 
 Im Ubuntu-Store nach "MySQL Workbench" suchen und installieren.
+Ich empfehle, unter Ubuntu zusätzlich auch die Keychain (alias Keyring) zu verwenden, siehe [[Keychain Keyring]].
 
 ## Verbindung
 
