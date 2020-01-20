@@ -1,6 +1,6 @@
 Welcome to the serialseries wiki!
 
-## Required Software
+## Recommended Software
 [[MySQL]]
 
 [[Postman]] for Web service queries
