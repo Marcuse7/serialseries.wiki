@@ -27,7 +27,7 @@ Feature Branch nach GitHub schieben:
 Im Browser zur Seite https://github.com/Marcuse7/serialseries wechseln.
 
 Meistens wird GitHub schon einen Pull Request vorschlagen:
-![GitHub schlägt Pull Request vor](https://imgur.com/a/yF6ArLV)
+![GitHub schlägt Pull Request vor](https://i.imgur.com/67jEnAk.png)
 
 Auf "Compare & Pull Request" klicken. 
 
