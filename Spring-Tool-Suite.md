@@ -4,6 +4,10 @@
 
 Auf Seite https://spring.io/tools gehen und die Linux-Version laden. In den "Persönlichen Ordner" (~) entpacken.
 
+## MenuLibre installieren
+
+Im Terminal `sudo apt-get install menulibre` ausführen.
+
 ## Start-Icon erstellen
 
 Eine Textdatei `~/.local/share/applications/STS.desktop` erzeugen und folgende Zeilen einfügen:
